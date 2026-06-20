@@ -21,7 +21,10 @@ I am not a vibe coder. I care about how a system behaves when a step fails, what
 
 ## Selected work
 
-- **[Warm Lead Reactivation System](https://github.com/fitzoutreach/warm-lead-reactivation-system)** — an objection routed reactivation engine that automatically re engages leads who did not book. Routes each lead into one of five branches based on the objection captured on the call, runs a multi touch cadence across SMS and email, detects replies on both channels to halt the sequence instantly, and ships with an A/B testing framework for continuous improvement. Published as system design and architecture. Outreach copy removed.
+- **[Warm Lead Reactivation System](https://github.com/fitzoutreach/warm-lead-reactivation-system)** — an objection routed reactivation engine that automatically re engages leads who did not book. Five branch routing, a multi touch cadence across SMS and email, reply detection on both channels to halt instantly, and a built in A/B testing framework. System design and architecture. Outreach copy removed.
+- **[Internal Ops Automation Platform](https://github.com/fitzoutreach/Internal-Ops-Automation-Platform)** — a self hosted n8n platform running a suite of internal ops agents on one firm rule: AI drafts, humans send. Platform design and reliability, no infrastructure detail.
+- **[Internal AI Ops Dashboard](https://github.com/fitzoutreach/ai-ops-dashboard)** — an internal command center with the Claude API proxied server side so no key ever reaches the browser. Architecture and the security decisions behind it.
+- **[Booking and Show Rate System](https://github.com/fitzoutreach/Booking-and-Show-Rate-System)** — a booking flow designed around the metric that matters, show rate, with a deliberate human confirmation step. System design only.
 
 More repositories in progress as I document what I build.
 
